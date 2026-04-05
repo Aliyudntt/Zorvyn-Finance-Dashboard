@@ -42,7 +42,7 @@ Built for **fast, secure, and structured financial data management**.
 1. Clone the repo:
 
 ```bash
-git clone <https://github.com/Aliyudntt/Zorvyn-Finance-Dashboard.git>
+git clone <repo_url>
 cd Zorvyn
 ```
 
