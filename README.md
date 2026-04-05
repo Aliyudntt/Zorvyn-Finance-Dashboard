@@ -11,7 +11,6 @@ Built for **fast, secure, and structured financial data management**.
 
 - Create, update, and manage users
 - Roles:
-
   - `Viewer` – Read-only access
   - `Analyst` – Read transactions & analytics
   - `Admin` – Full control
@@ -43,7 +42,7 @@ Built for **fast, secure, and structured financial data management**.
 1. Clone the repo:
 
 ```bash
-git clone <repo_url>
+git clone <https://github.com/Aliyudntt/Zorvyn-Finance-Dashboard.git>
 cd Zorvyn
 ```
 
